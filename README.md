@@ -7,6 +7,8 @@ server-authoritative checkout, and Mailgun order confirmations.
 > Looking for architecture, conventions, and the decision log?
 > Read **[AGENTS.md](./AGENTS.md)**.
 
+Live deployment: [https://yuhmyuhm-catering-services.vercel.app/](https://yuhmyuhm-catering-services.vercel.app/)
+
 ---
 
 ## Why this stack
@@ -273,8 +275,3 @@ while browsing uses `RATE_LIMIT_MAX_REQUESTS`, default **120/min**.
 
 Finally add the deployed storefront origin to `CORS_ORIGINS` on the API.
 
----
-
-## License
-
-Proprietary — © Yuhmyuhm Catering Services.
